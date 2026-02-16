@@ -78,7 +78,6 @@ export default function Page() {
   // console.log(moviePeopleDatas, "moviePeopleDatas");
   return (
     <div className="min-h-screen bg-[#F9FAFB]">
-      {/* HEADER */}
       <Header />
 
       {/* MAIN CONTENT */}
@@ -125,7 +124,7 @@ export default function Page() {
           />
           <div className="relative">
             <img
-              className="w-[760px] h-[480px] rounded-lg object-cover shadow-md"
+              className="w-[760px] h-[428px] rounded-lg object-cover shadow-md"
               src={`https://image.tmdb.org/t/p/original${movieDetail?.backdrop_path}`}
               alt={movieDetail?.title}
             />
